@@ -1,0 +1,24 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Block all CSV files and exports by default, then allow only the synthetic sample
+*.csv
+!samples/fake_export.csv
+
+# Block generated reports and logs
+*.json
+*.txt
+*.log
+!samples/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json

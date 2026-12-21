@@ -1,0 +1,5 @@
+name,url,username,password
+Example Mail,https://mail.example.com,alice@example.com,CorrectHorseBatteryStaple!
+Example Bank,https://bank.example.org,alice_bank,SharedDemoPass123!
+Example Shop,https://shop.example.net,alice_shop,SharedDemoPass123!
+Missing Secret,https://portal.example.edu,alice_edu,
